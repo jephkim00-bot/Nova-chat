@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Chat</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <h1>Nova Chat</h1>
+  <div id="auth">
+    <input id="nom" placeholder="Ton nom" maxlength="30">
+    <input id="email" type="email" placeholder="E-mail">
+    <input id="mdp" type="password" placeholder="Mot de passe">
+    <button id="inscrire">S'inscrire</button>
+    <button id="connecter">Se connecter</button>
+  </div>
+  <div id="liste" hidden>
+    <button id="sortir">Déconnexion</button>
+    <h3>Choisis une personne</h3>
+    <div id="personnes"></div>
+  </div>
+  <div id="chat" hidden>
+    <button id="retour">Retour</button>
+    <h3 id="titre"></h3>
+    <div id="messages"></div>
+    <input id="texte" placeholder="Message">
+    <button id="envoyer">Envoyer</button>
+  </div>
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
